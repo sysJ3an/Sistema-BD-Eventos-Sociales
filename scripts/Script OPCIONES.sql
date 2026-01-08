@@ -1,0 +1,56 @@
+select * from TIPO_CLIENTE
+	insert into TIPO_CLIENTE(DescripcionTC)
+	values
+	('NATURAL'),
+	('JURIDICO');
+
+select * from TIPO_EVENTO
+	insert into TIPO_EVENTO
+	values
+	('CUMPLEAÑOS'),
+	('QUINCEAÑEROS'),
+	('MATRIMONIO'),
+	('BAUTIZO'),
+	('PROGRAMA CORPORATIVO'),
+	('PROMOCIONES'),
+	('SHOW INFANTIL');
+
+select * from TIPO_LOCAL
+	insert into TIPO_LOCAL(DescripcionTipoLocal)
+	values
+	('ABIERTO'),
+	('CERRADO')
+
+select * from PERMISO
+	insert into PERMISO(DescripcionPermiso)
+	values
+	('DECLARACION JURADA ALCALDE'),
+	('CERTIFICADO DE DEFENSA CIVIL'),
+	('COPIA DE RECIBO DE IMPUESTOS'),
+	('AUTORIZACION DE APDAYC'),
+	('NO REQUIERE PERMISO');
+
+select * from COMODIN
+	insert into COMODIN(ComodinesEvento)
+	values
+	('MOTOR LUZ'),
+	('SILLAS ADICIONALES'),
+	('MESAS ADICIONALES'),
+	('PLATILLOS ADICIONALES'),
+	('EQUIPO SONIDO');
+
+select * from TIPO_SERVICIO_PROVEEDOR
+	insert into TIPO_SERVICIO_PROVEEDOR(DescripcionServicio)
+	values
+	('SEGURIDAD'),
+	('AMBIENTACION INTERIORES'),
+	('IMPRENTA'),
+	('EQUIPO AUDIOVISUAL'),
+	('BOCADITOS Y BEBIDAS'),
+	('MOBILIARIOS'),
+	('BAR'),
+	('COMIDA CRIOLLA'),
+	('COMIDA ORIENTAL'),
+	('COMIDA EUROPEA'),
+	('SONIDO Y MUSICA'),
+	('ORQUESTA');
