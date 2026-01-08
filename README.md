@@ -8,7 +8,7 @@ La empresa se especializa en la planificación y ejecución de eventos sociales,
 * **Ambientación:** Decoración de ambientes, estructuras y diseño de espacios.* * **Entretenimiento:** Servicios de animación y coordinación de eventos.
 
 ## Tecnologías
-* **Base de Datos:** SQL Server.
-* **Modelado de Datos:** Erwin Data Modeler (Modelado físico y lógico).
-* **Ingeniería de Software:** IBM Rational Software Architect (RSA) para el diseño de arquitectura y diagramas.
+* **Base de Datos:** SQL Server `scripts/`.
+* **Modelado de Datos:** Erwin Data Modeler (Modelado físico y lógico)`ERWIN/`.
+* **Ingeniería de Software:** IBM Rational Software Architect (RSA) para el diseño de arquitectura y diagramas `IBM RSA/`.
 * **Documentación:** Informe detallado en la carpeta `docs/`.
